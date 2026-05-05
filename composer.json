@@ -3,7 +3,10 @@
     "autoload": {
         "psr-4": {
             "Nastena\\HexletPhp\\": "src/"
-        }
+        },
+        "files": [
+            "src/Runner.php"
+    ]
     },
     "authors": [
         {
@@ -11,5 +14,7 @@
             "email": "revekka29@mail.ru"
         }
     ],
-    "require": {}
+    "require": {
+        "illuminate/collections": "^13.7"
+    }
 }
