@@ -14,7 +14,13 @@
             "email": "revekka29@mail.ru"
         }
     ],
+    "scripts": {
+        "phpcs": "phpcs --standard=PSR12 --ignore=vendor/ src/"
+    },
     "require": {
         "illuminate/collections": "^13.7"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^4.0"
     }
 }
